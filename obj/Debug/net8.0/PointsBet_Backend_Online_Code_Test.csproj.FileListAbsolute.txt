@@ -1,0 +1,14 @@
+C:\Projects\PointsBet_Backend_Online_Code_Test\bin\Debug\net8.0\PointsBet_Backend_Online_Code_Test.deps.json
+C:\Projects\PointsBet_Backend_Online_Code_Test\bin\Debug\net8.0\PointsBet_Backend_Online_Code_Test.dll
+C:\Projects\PointsBet_Backend_Online_Code_Test\bin\Debug\net8.0\PointsBet_Backend_Online_Code_Test.pdb
+C:\Projects\PointsBet_Backend_Online_Code_Test\obj\Debug\net8.0\PointsBet_Backend_Online_Code_Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\PointsBet_Backend_Online_Code_Test\obj\Debug\net8.0\PointsBet_Backend_Online_Code_Test.AssemblyInfoInputs.cache
+C:\Projects\PointsBet_Backend_Online_Code_Test\obj\Debug\net8.0\PointsBet_Backend_Online_Code_Test.AssemblyInfo.cs
+C:\Projects\PointsBet_Backend_Online_Code_Test\obj\Debug\net8.0\PointsBet_Backend_Online_Code_Test.csproj.CoreCompileInputs.cache
+C:\Projects\PointsBet_Backend_Online_Code_Test\obj\Debug\net8.0\PointsBet_Backend_Online_Code_Test.dll
+C:\Projects\PointsBet_Backend_Online_Code_Test\obj\Debug\net8.0\refint\PointsBet_Backend_Online_Code_Test.dll
+C:\Projects\PointsBet_Backend_Online_Code_Test\obj\Debug\net8.0\PointsBet_Backend_Online_Code_Test.pdb
+C:\Projects\PointsBet_Backend_Online_Code_Test\obj\Debug\net8.0\ref\PointsBet_Backend_Online_Code_Test.dll
+C:\Projects\PointsBet_Backend_Online_Code_Test\bin\Debug\net8.0\PointsBet_Backend_Online_Code_Test.exe
+C:\Projects\PointsBet_Backend_Online_Code_Test\bin\Debug\net8.0\PointsBet_Backend_Online_Code_Test.runtimeconfig.json
+C:\Projects\PointsBet_Backend_Online_Code_Test\obj\Debug\net8.0\PointsBet_Backend_Online_Code_Test.genruntimeconfig.cache

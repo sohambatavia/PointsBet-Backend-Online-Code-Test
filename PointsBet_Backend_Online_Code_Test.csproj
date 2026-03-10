@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="PointsBet_Backend_Online_Code_Test.Tests\**" />
+    <EmbeddedResource Remove="PointsBet_Backend_Online_Code_Test.Tests\**" />
+    <None Remove="PointsBet_Backend_Online_Code_Test.Tests\**" />
+  </ItemGroup>
+
+</Project>

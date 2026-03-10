@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\PointsBet_Backend_Online_Code_Test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D05D744-0D2A-4B3B-AB36-DEB20088EF74}|PointsBet_Backend_Online_Code_Test.Tests\\PointsBet_Backend_Online_Code_Test.Tests.csproj|c:\\projects\\pointsbet_backend_online_code_test\\pointsbet_backend_online_code_test.tests\\stringformattertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D05D744-0D2A-4B3B-AB36-DEB20088EF74}|PointsBet_Backend_Online_Code_Test.Tests\\PointsBet_Backend_Online_Code_Test.Tests.csproj|solutionrelative:pointsbet_backend_online_code_test.tests\\stringformattertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32242FB3-03D0-43A7-9ED0-922A9ED10D3B}|PointsBet_Backend_Online_Code_Test.csproj|c:\\projects\\pointsbet_backend_online_code_test\\stringformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32242FB3-03D0-43A7-9ED0-922A9ED10D3B}|PointsBet_Backend_Online_Code_Test.csproj|solutionrelative:stringformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32242FB3-03D0-43A7-9ED0-922A9ED10D3B}|PointsBet_Backend_Online_Code_Test.csproj|c:\\projects\\pointsbet_backend_online_code_test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32242FB3-03D0-43A7-9ED0-922A9ED10D3B}|PointsBet_Backend_Online_Code_Test.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StringFormatterTests.cs",
+              "DocumentMoniker": "C:\\Projects\\PointsBet_Backend_Online_Code_Test\\PointsBet_Backend_Online_Code_Test.Tests\\StringFormatterTests.cs",
+              "RelativeDocumentMoniker": "PointsBet_Backend_Online_Code_Test.Tests\\StringFormatterTests.cs",
+              "ToolTip": "C:\\Projects\\PointsBet_Backend_Online_Code_Test\\PointsBet_Backend_Online_Code_Test.Tests\\StringFormatterTests.cs",
+              "RelativeToolTip": "PointsBet_Backend_Online_Code_Test.Tests\\StringFormatterTests.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:58:42.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StringFormatter.cs",
+              "DocumentMoniker": "C:\\Projects\\PointsBet_Backend_Online_Code_Test\\StringFormatter.cs",
+              "RelativeDocumentMoniker": "StringFormatter.cs",
+              "ToolTip": "C:\\Projects\\PointsBet_Backend_Online_Code_Test\\StringFormatter.cs",
+              "RelativeToolTip": "StringFormatter.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAUwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:43:36.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\PointsBet_Backend_Online_Code_Test\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Projects\\PointsBet_Backend_Online_Code_Test\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:43:05.149Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
